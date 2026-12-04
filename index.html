@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nishat Tasnim - Civil Engineering Portfolio</title>
+  <style>
+    :root {
+      --primary: #0f3d5e;
+      --accent: #1e7e75;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    nav {
+      background: var(--card);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      padding: 0.9rem 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    nav .logo { font-weight: 700; font-size: 1.15rem; color: var(--primary); }
+    nav ul { list-style: none; display: flex; gap: 1.2rem; flex-wrap: wrap; }
+    nav a { text-decoration: none; color: var(--text); font-size: 0.92rem; font-weight: 500; }
+    nav a:hover { color: var(--accent); }
+
+    .hero {
+      max-width: 1050px;
+      margin: 2.5rem auto;
+      padding: 2.5rem;
+      background: var(--card);
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+    .hero-text h1 { font-size: 2.1rem; color: var(--primary); margin-bottom: 0.3rem; }
+    .hero-text h2 { font-size: 1.1rem; color: var(--accent); font-weight: 600; margin-bottom: 1rem; }
+    .hero-text p { color: var(--muted); margin-bottom: 1.5rem; max-width: 720px; }
+    .btn {
+      display: inline-block;
+      background: var(--primary);
+      color: #fff;
+      padding: 0.65rem 1.3rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 500;
+      margin-right: 0.6rem;
+      margin-bottom: 0.5rem;
+    }
+    .btn-outline {
+      background: transparent;
+      color: var(--primary);
+      border: 1.5px solid var(--primary);
+    }
+
+    section {
+      max-width: 1050px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    h3.section-title {
+      font-size: 1.5rem;
+      color: var(--primary);
+      margin-bottom: 1.2rem;
+      border-left: 4px solid var(--accent);
+      padding-left: 0.75rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+      gap: 1.3rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.4rem;
+    }
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 6px;
+      margin-bottom: 0.9rem;
+      background: #e2e8f0;
+    }
+    .card h4 { color: var(--primary); margin-bottom: 0.5rem; font-size: 1.08rem; }
+    .card p, .card li { color: var(--muted); font-size: 0.94rem; }
+    .card ul { padding-left: 1.2rem; margin-top: 0.5rem; }
+    .tag {
+      display: inline-block;
+      background: #e6f4f1;
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.25rem 0.65rem;
+      border-radius: 4px;
+      margin: 0.2rem 0.2rem 0 0;
+    }
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+      border-top: 1px solid var(--border);
+      margin-top: 3rem;
+      background: var(--card);
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">Nishat Tasnim</div>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#thesis">Thesis</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <div class="hero">
+    <div class="hero-text">
+      <h1>Hello, I'm NISHAT TASNIM</h1>
+      <h2>Civil Engineering Graduate (MIST) | Environmental &amp; Structural Focus</h2>
+      <p>
+        B.Sc. in Civil Engineering graduate from MIST specializing in Environmental and Structural Engineering. Open to Junior/Assistant Engineer and Research Assistant (RA) positions.
+      </p>
+      <a href="#contact" class="btn">Get in Touch</a>
+      <a href="https://linkedin.com" target="_blank" class="btn btn-outline">LinkedIn Profile</a>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h3 class="section-title">About Me</h3>
+    <div class="card">
+      <p>
+        Civil Engineering graduate from MIST with a Major in Environmental Engineering and a Minor in Structural Engineering. Experienced in ETABS, SAP2000, MIDAS Civil, ArcGIS, and site supervision.
+      </p>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <h3 class="section-title">Skills &amp; Software</h3>
+    <div class="grid">
+      <div class="card">
+        <h4>Structural &amp; CAD Software</h4>
+        <span class="tag">ETABS</span>
+        <span class="tag">SAP2000</span>
+        <span class="tag">MIDAS Civil</span>
+        <span class="tag">AutoCAD</span>
+      </div>
+      <div class="card">
+        <h4>Environmental, GIS &amp; Programming</h4>
+        <span class="tag">ArcGIS (ArcMap)</span>
+        <span class="tag">Python</span>
+        <span class="tag">MATLAB</span>
+        <span class="tag">MS Excel</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <h3 class="section-title">Engineering Projects</h3>
+    <div class="grid">
+      <div class="card">
+        <img src="images/project1.png" alt="G+8 Concrete Building ETABS" />
+        <h4>Analysis of a G+8 Storied Concrete Building (ETABS)</h4>
+        <p>3D structural modeling and analysis of a G+8 RC building per <strong>BNBC 2020</strong>, covering strength design and serviceability checks (drift, sway, and deflection).</p>
+      </div>
+
+      <div class="card">
+        <img src="images/project2.png" alt="G+5 Steel Building ETABS" />
+        <h4>Analysis of a G+5 Storied Steel Building (ETABS)</h4>
+        <p>Structural steel frame modeling and evaluation in ETABS following <strong>AISC</strong> codes for load combinations and stability.</p>
+      </div>
+
+      <div class="card">
+        <img src="images/project3.png" alt="155 ft Span Bridge MIDAS" />
+        <h4>Analysis of a 155&prime; Span Bridge (MIDAS)</h4>
+        <p>Span bridge analysis in <strong>MIDAS Civil</strong> evaluating girder reactions, bending moments, and deflections under moving vehicular loads.</p>
+      </div>
+
+      <div class="card">
+        <img src="images/project4.png" alt="Truss Bridge Analysis SAP2000" />
+        <h4>Analysis of a Truss Bridge (SAP2000)</h4>
+        <p>Structural modeling and analysis of a steel truss bridge in <strong>SAP2000</strong> to evaluate member axial forces, joint displacements, and load distribution under dead and moving live loads.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- THESIS -->
+  <section id="thesis">
+    <h3 class="section-title">Undergraduate Thesis</h3>
+    <div class="card">
+      <h4>Nutrient and Heavy Metal Pollution in Banani Lake</h4>
+      <ul>
+        <li>Water quality and spatial GIS mapping across 15 Banani Lake stations against Bangladesh ECR 2023 standards.</li>
+        <li>Proposed mitigation framework featuring DEWATS, settling basins, and mini-wetlands.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE & HONORS -->
+  <section id="experience">
+    <h3 class="section-title">Experience, Certifications &amp; Honors</h3>
+    <div class="grid">
+      <div class="card">
+        <h4>Civil Engineering Intern — CMES (Army) / MES</h4>
+        <p><strong>Dhaka, Bangladesh</strong></p>
+        <ul>
+          <li>Observed construction site quality control and drafted daily technical reports.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>Certifications &amp; Awards</h4>
+        <ul>
+          <li><strong>Dean’s Award (3rd Year):</strong> MIST.</li>
+          <li><strong>Python Certification Course:</strong> EECE Dept., MIST (Sep 2026).</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <h3 class="section-title">Education</h3>
+    <div class="card">
+      <h4>B.Sc. in Civil Engineering — Military Institute of Science and Technology (MIST)</h4>
+      <p>May 2022 – June 2026 | Major: Environmental Engineering | Minor: Structural Engineering</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h3 class="section-title">Get In Touch</h3>
+    <div class="card">
+      <p>Available for junior engineering, research assistant, or project roles.</p>
+      <p style="margin-top: 0.7rem;">
+        <strong>Location:</strong> Tongi, Dhaka, Bangladesh<br />
+        <strong>LinkedIn:</strong> <a href="https://linkedin.com" target="_blank">https://linkedin.com</a>
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2026 Nishat Tasnim. All rights reserved.
+  </footer>
+
+</body>
+</html>
+
